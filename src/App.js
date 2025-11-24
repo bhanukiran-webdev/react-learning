@@ -6,9 +6,6 @@ function App() {
     <div className="App">
       <header className="App-header">
         
-        <a>
-          JBK Learning React
-        </a>
       </header>
     </div>
   );
